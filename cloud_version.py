@@ -6,7 +6,7 @@ import time
 import requests
 import subprocess
 from datetime import datetime
-from tkinter import Tk, Listbox, Button, Label, messagebox
+from tkinter import Tk, Listbox, Button, Label, messagebox, MULTIPLE, SINGLE
 
 # ================= 配置（相对路径） =================
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
